@@ -1,0 +1,34 @@
+
+  
+  .image {
+    width: 75% !important;
+    height: 232px !important;
+     align-items: center !important;
+    margin: auto !important;
+  }
+  
+  .content {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    align-items: center;
+  }
+  
+  .name {
+    font-weight: 600;
+    font-size: 14px;
+    margin: 0;
+    color: #333;
+    line-height: 1.2;
+  }
+  
+  .rocket-name {
+    font-size: 12px;
+    color: #6c757d;
+    opacity: 0.5 !important;
+    margin: 0;
+  }
+  
+  
