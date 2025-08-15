@@ -1,6 +1,6 @@
 # Паттерны Reactgit init
 
-[@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react)
+[мое приложение ](https://spacex-launches-pied.vercel.app/)
 Тебе необходимо реализовать страницу со списком запусков SpaceX за 2020 год. Для этого создай репозиторий на GitHub со стеком Vite + React + TypeScript. Для облегчения работы со стилями и компонентами необходимо использовать библиотеку компонентов Mantine.
 
 Макет и библиотека компонентов
